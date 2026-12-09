@@ -1,3 +1,5 @@
+This is a copy of the private Garrison Repo used in the GlitchForge paper. We made it separate here so that the exact version is available for those wanting to replicate our results.
+
 # Garrison
 
 <p align="center">
