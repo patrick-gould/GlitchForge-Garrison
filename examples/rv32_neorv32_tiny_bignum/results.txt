@@ -1,0 +1,12 @@
+   INFO | 2026-07-22 00:39:40,302 | ===== SUMMARY OF RESULTS =====
+   INFO | 2026-07-22 00:39:40,302 | Analyzed binary: simpleserial-glitch-tiny-bignum-CW308_NEORV32.bin
+   INFO | 2026-07-22 00:39:40,302 |        Hardware: ICE40-NEORV32[simpleserial-glitch-tiny-bignum-CW308_NEORV32.bin]
+   INFO | 2026-07-22 00:39:40,302 |     Fault Model: InstructionSkipFault
+   INFO | 2026-07-22 00:39:40,302 |    Attack Model: TargetAddressAttacker[0x178]
+   INFO | 2026-07-22 00:39:40,302 | -----------------------
+   INFO | 2026-07-22 00:39:40,302 |  Unique Attacks: 1
+   INFO | 2026-07-22 00:39:40,302 | -----------------------
+   INFO | 2026-07-22 00:39:40,302 | Exploitable Patterns:
+   INFO | 2026-07-22 00:39:40,302 |     0x230
+   INFO | 2026-07-22 00:39:40,302 | -----------------------
+./emulate.py > results.txt  30.33s user 7.58s system 124% cpu 30.540 total

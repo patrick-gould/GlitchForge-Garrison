@@ -1,0 +1,16 @@
+   INFO | 2026-07-22 00:36:53,001 | ===== SUMMARY OF RESULTS =====
+   INFO | 2026-07-22 00:36:53,001 | Analyzed binary: simpleserial-glitch-ARMORY-aes-CW308_NEORV32.bin
+   INFO | 2026-07-22 00:36:53,001 |        Hardware: ICE40-NEORV32[simpleserial-glitch-ARMORY-aes-CW308_NEORV32.bin]
+   INFO | 2026-07-22 00:36:53,001 |     Fault Model: InstructionSkipFault
+   INFO | 2026-07-22 00:36:53,001 |    Attack Model: TargetAddressAttacker[0x178]
+   INFO | 2026-07-22 00:36:53,001 | -----------------------
+   INFO | 2026-07-22 00:36:53,001 |  Unique Attacks: 5
+   INFO | 2026-07-22 00:36:53,002 | -----------------------
+   INFO | 2026-07-22 00:36:53,002 | Exploitable Patterns:
+   INFO | 2026-07-22 00:36:53,002 |     0x23c
+   INFO | 2026-07-22 00:36:53,002 |     0x240
+   INFO | 2026-07-22 00:36:53,002 |     0x26c
+   INFO | 2026-07-22 00:36:53,002 |     0xc54
+   INFO | 2026-07-22 00:36:53,002 |     0xc94
+   INFO | 2026-07-22 00:36:53,002 | -----------------------
+./emulate.py > results.txt  5.05s user 1.20s system 112% cpu 5.574 total

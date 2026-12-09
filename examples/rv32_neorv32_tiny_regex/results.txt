@@ -1,0 +1,15 @@
+   INFO | 2026-07-22 00:40:03,495 | ===== SUMMARY OF RESULTS =====
+   INFO | 2026-07-22 00:40:03,496 | Analyzed binary: simpleserial-glitch-tiny-regex-CW308_NEORV32.bin
+   INFO | 2026-07-22 00:40:03,496 |        Hardware: ICE40-NEORV32[simpleserial-glitch-tiny-regex-CW308_NEORV32.bin]
+   INFO | 2026-07-22 00:40:03,496 |     Fault Model: InstructionSkipFault
+   INFO | 2026-07-22 00:40:03,496 |    Attack Model: TargetAddressAttacker[0x178]
+   INFO | 2026-07-22 00:40:03,496 | -----------------------
+   INFO | 2026-07-22 00:40:03,496 |  Unique Attacks: 4
+   INFO | 2026-07-22 00:40:03,496 | -----------------------
+   INFO | 2026-07-22 00:40:03,496 | Exploitable Patterns:
+   INFO | 2026-07-22 00:40:03,496 |     0x1dc
+   INFO | 2026-07-22 00:40:03,496 |     0x220
+   INFO | 2026-07-22 00:40:03,496 |     0x22c
+   INFO | 2026-07-22 00:40:03,496 |     0x230
+   INFO | 2026-07-22 00:40:03,496 | -----------------------
+./emulate.py > results.txt  5.51s user 1.27s system 108% cpu 6.268 total

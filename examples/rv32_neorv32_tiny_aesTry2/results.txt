@@ -1,0 +1,13 @@
+   INFO | 2026-07-25 14:55:13,811 | ===== SUMMARY OF RESULTS =====
+   INFO | 2026-07-25 14:55:13,811 | Analyzed binary: simpleserial-glitch-tiny-aes-CW308_NEORV32.bin
+   INFO | 2026-07-25 14:55:13,811 |        Hardware: ICE40-NEORV32[simpleserial-glitch-tiny-aes-CW308_NEORV32.bin]
+   INFO | 2026-07-25 14:55:13,811 |     Fault Model: InstructionSkipFault
+   INFO | 2026-07-25 14:55:13,811 |    Attack Model: TargetAddressAttacker[0x180]
+   INFO | 2026-07-25 14:55:13,811 | -----------------------
+   INFO | 2026-07-25 14:55:13,811 |  Unique Attacks: 3
+   INFO | 2026-07-25 14:55:13,811 | -----------------------
+   INFO | 2026-07-25 14:55:13,811 | Exploitable Patterns:
+   INFO | 2026-07-25 14:55:13,811 |     0x23c
+   INFO | 2026-07-25 14:55:13,811 |     0x240
+   INFO | 2026-07-25 14:55:13,811 |     0x25c
+   INFO | 2026-07-25 14:55:13,811 | -----------------------

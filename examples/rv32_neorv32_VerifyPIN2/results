@@ -1,0 +1,21 @@
+INFO | 2026-07-28 17:50:40,192 | ===== SUMMARY OF RESULTS =====
+   INFO | 2026-07-28 17:50:40,192 | Analyzed binary: simpleserial-glitch-VerifyPIN3-CW308_NEORV32.bin
+   INFO | 2026-07-28 17:50:40,192 |        Hardware: ICE40-NEORV32[simpleserial-glitch-VerifyPIN3-CW308_NEORV32.bin]
+   INFO | 2026-07-28 17:50:40,192 |     Fault Model: InstructionSkipFault
+   INFO | 2026-07-28 17:50:40,192 |    Attack Model: TargetAddressAttacker[0x464]
+   INFO | 2026-07-28 17:50:40,192 | -----------------------
+   INFO | 2026-07-28 17:50:40,192 |  Unique Attacks: 11
+   INFO | 2026-07-28 17:50:40,192 | -----------------------
+   INFO | 2026-07-28 17:50:40,192 | Exploitable Patterns:
+   INFO | 2026-07-28 17:50:40,192 |     0x42c
+   INFO | 2026-07-28 17:50:40,192 |     0x444
+   INFO | 2026-07-28 17:50:40,192 |     0x448
+   INFO | 2026-07-28 17:50:40,192 |     0x44c
+   INFO | 2026-07-28 17:50:40,192 |     0x2ec
+   INFO | 2026-07-28 17:50:40,192 |     0x2f0
+   INFO | 2026-07-28 17:50:40,192 |     0x358
+   INFO | 2026-07-28 17:50:40,192 |     0x35c
+   INFO | 2026-07-28 17:50:40,192 |     0x3b4
+   INFO | 2026-07-28 17:50:40,192 |     0x3b8
+   INFO | 2026-07-28 17:50:40,192 |     0x3d4
+   INFO | 2026-07-28 17:50:40,192 | -----------------------

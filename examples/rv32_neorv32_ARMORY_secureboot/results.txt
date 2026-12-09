@@ -1,0 +1,15 @@
+   INFO | 2026-07-22 00:37:44,868 | ===== SUMMARY OF RESULTS =====
+   INFO | 2026-07-22 00:37:44,868 | Analyzed binary: simpleserial-glitch-ARMORY-secureboot-CW308_NEORV32.bin
+   INFO | 2026-07-22 00:37:44,868 |        Hardware: ICE40-NEORV32[simpleserial-glitch-ARMORY-secureboot-CW308_NEORV32.bin]
+   INFO | 2026-07-22 00:37:44,868 |     Fault Model: InstructionSkipFault
+   INFO | 2026-07-22 00:37:44,868 |    Attack Model: TargetAddressAttacker[0x178]
+   INFO | 2026-07-22 00:37:44,868 | -----------------------
+   INFO | 2026-07-22 00:37:44,868 |  Unique Attacks: 4
+   INFO | 2026-07-22 00:37:44,868 | -----------------------
+   INFO | 2026-07-22 00:37:44,868 | Exploitable Patterns:
+   INFO | 2026-07-22 00:37:44,868 |     0x834
+   INFO | 2026-07-22 00:37:44,868 |     0x240
+   INFO | 2026-07-22 00:37:44,868 |     0x244
+   INFO | 2026-07-22 00:37:44,868 |     0x88c
+   INFO | 2026-07-22 00:37:44,868 | -----------------------
+./emulate.py > results.txt  0.52s user 0.15s system 63% cpu 1.044 total
